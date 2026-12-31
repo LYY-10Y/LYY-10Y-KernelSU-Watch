@@ -1,0 +1,51 @@
+{
+  "item": {
+    "id": "com.kernelsu.watch",
+    "restype": "quick_app",
+    "name": "【10Y】KernelSU-Vela",
+    "description": "KernelSU Watch 是面向 Xiaomi Vela 智能手表的 KernelSU 风格管理器，基于快应用（.ux）开发，提供主页状态、安装引导、超级用户、模块与模块仓库、授权日志、主题设置等 13 个界面，适配 336×480 方形表盘。\n\n当前版本为界面与交互原型，不涉及内核级 Root 或实际刷写操作。MIT 开源。",
+    "preview": [
+      "media/93005.png",
+      "media/93010.png",
+      "media/93011.png",
+      "media/93006.png",
+      "media/93007.png",
+      "media/93008.png",
+      "media/93009.png"
+    ],
+    "icon": "media/93002.png",
+    "cover": "media/93004.png",
+    "author": [
+      {
+        "name": "ybf0826",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "官网（可下载源码）",
+      "url": "https://10y-lyy.link",
+      "icon": "link-simple-break"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com/10Y-LYY",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "3.2.8",
+      "file_name": "downloads/com.kernelsu.watch.release.3.2.8.rpk",
+      "versionCode": 328,
+      "updatelogs": [
+        {
+          "version": "",
+          "content": "v3.2.8 (328)\n- 修复 Vela 上双行文本标题与副标题重叠\n- 修复卡片内容裁切、滚动高度异常与无法滑动\n- 修复进度超过 100%、按钮文字截断\n- 修复状态持久化未读取、深色主题不生效\n- 首页新增「安装 KernelSU」直接入口\n- 说明：当前为界面与交互原型，不涉及内核级 Root"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
